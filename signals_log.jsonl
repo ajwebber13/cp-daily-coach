@@ -3288,3 +3288,33 @@
 {"date": "2026-12-01", "ticker": "ADBE", "signal": "PUT WATCH", "score": 90, "entry": 226.43, "stop": 243.69, "target": 200.54, "reward_risk": 1.5}
 {"date": "2026-12-01", "ticker": "ADI", "signal": "PUT WATCH", "score": 90, "entry": 350.87, "stop": 398.81, "target": 278.97, "reward_risk": 1.5}
 {"date": "2026-12-01", "ticker": "BLDR", "signal": "PUT WATCH", "score": 90, "entry": 60.63, "stop": 66.9, "target": 51.23, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "APD", "signal": "BUY", "score": 80, "entry": 317.61, "stop": 304.92, "target": 336.64, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "ABNB", "signal": "BUY", "score": 80, "entry": 184.65, "stop": 172.03, "target": 203.58, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "APH", "signal": "BUY", "score": 80, "entry": 82.97, "stop": 74.37, "target": 95.87, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "APO", "signal": "BUY", "score": 80, "entry": 124.33, "stop": 115.56, "target": 137.5, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "BRO", "signal": "BUY", "score": 80, "entry": 75.46, "stop": 70.94, "target": 82.23, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "CVNA", "signal": "BUY", "score": 80, "entry": 73.96, "stop": 66.34, "target": 85.39, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "DXCM", "signal": "BUY", "score": 80, "entry": 85.77, "stop": 79.98, "target": 94.45, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "DOV", "signal": "BUY", "score": 80, "entry": 211.94, "stop": 201.16, "target": 228.11, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "EMR", "signal": "BUY", "score": 80, "entry": 169.56, "stop": 158.64, "target": 185.93, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "FOXA", "signal": "BUY", "score": 80, "entry": 68.71, "stop": 64.21, "target": 75.46, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "FOX", "signal": "BUY", "score": 80, "entry": 61.45, "stop": 57.44, "target": 67.47, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "GRMN", "signal": "BUY", "score": 80, "entry": 293.92, "stop": 276.37, "target": 320.25, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "GE", "signal": "BUY", "score": 80, "entry": 338.01, "stop": 318.06, "target": 367.93, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "GPN", "signal": "BUY", "score": 80, "entry": 96.21, "stop": 87.73, "target": 108.94, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "DOC", "signal": "BUY", "score": 80, "entry": 20.41, "stop": 19.47, "target": 21.82, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "ADI", "signal": "PUT WATCH", "score": 80, "entry": 361.08, "stop": 406.97, "target": 292.24, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "CFG", "signal": "PUT WATCH", "score": 80, "entry": 61.94, "stop": 65.11, "target": 57.17, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "CEG", "signal": "PUT WATCH", "score": 80, "entry": 259.27, "stop": 284.14, "target": 221.96, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "DLR", "signal": "PUT WATCH", "score": 80, "entry": 170.34, "stop": 182.52, "target": 152.05, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "ECHO", "signal": "PUT WATCH", "score": 80, "entry": 94.01, "stop": 103.55, "target": 79.7, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "ISRG", "signal": "PUT WATCH", "score": 80, "entry": 418.61, "stop": 446.48, "target": 376.81, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "IRM", "signal": "PUT WATCH", "score": 80, "entry": 107.18, "stop": 115.18, "target": 95.18, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "KEY", "signal": "PUT WATCH", "score": 80, "entry": 20.07, "stop": 21.0, "target": 18.66, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "TAP", "signal": "PUT WATCH", "score": 80, "entry": 39.33, "stop": 41.8, "target": 35.64, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "MS", "signal": "PUT WATCH", "score": 80, "entry": 176.65, "stop": 187.91, "target": 159.75, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "NKE", "signal": "PUT WATCH", "score": 80, "entry": 35.71, "stop": 38.52, "target": 31.49, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "PNC", "signal": "PUT WATCH", "score": 80, "entry": 220.84, "stop": 231.61, "target": 204.67, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "RF", "signal": "PUT WATCH", "score": 80, "entry": 27.33, "stop": 28.58, "target": 25.45, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "SBAC", "signal": "PUT WATCH", "score": 80, "entry": 176.29, "stop": 186.91, "target": 160.37, "reward_risk": 1.5}
+{"date": "2026-12-02", "ticker": "UBER", "signal": "PUT WATCH", "score": 80, "entry": 66.61, "stop": 71.04, "target": 59.97, "reward_risk": 1.5}
